@@ -1,0 +1,3 @@
+@Qualifier
+@Retention(AnnotationRetention.BINARY)
+annotation class JsonPlaceHolderRetrofit
